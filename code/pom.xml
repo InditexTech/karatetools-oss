@@ -155,7 +155,7 @@
     <!-- 3.X.X : Version for Jakarta Messaging 3.0 -->
     <rabbitmq-jms-client.version>3.9.0</rabbitmq-jms-client.version>
     <!-- Karate Clients - Kafka  -->
-    <kafka-clients.version>3.9.2</kafka-clients.version>
+    <kafka-clients.version>4.2.2</kafka-clients.version>
     <kafka-avro-serializer.version>7.8.5</kafka-avro-serializer.version>
 
     <!-- Karate Generators -->
