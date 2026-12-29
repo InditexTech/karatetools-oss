@@ -627,7 +627,7 @@ jobs:
 
       - name: Bump CHANGELOG for release
         if: steps.release-plan.outputs.resume != 'true' && steps.lifecycle.outputs.mode != 'delegated'
-        uses: release-flow/keep-a-changelog-action@74931dec7ecdbfc8e38ac9ae7e8dd84c08db2f32 # v3.0.0
+        uses: release-flow/keep-a-changelog-action@26bdceef66116579a12f19fdb749a3a83be431fb # v3.2.0
         with:
           command: bump
           version: ${{ env.RELEASE_BUMP }}
@@ -747,7 +747,7 @@ jobs:
 
       - name: Bump CHANGELOG for delegated release
         if: steps.lifecycle.outputs.mode == 'delegated'
-        uses: release-flow/keep-a-changelog-action@74931dec7ecdbfc8e38ac9ae7e8dd84c08db2f32 # v3.0.0
+        uses: release-flow/keep-a-changelog-action@26bdceef66116579a12f19fdb749a3a83be431fb # v3.2.0
         with:
           command: bump
           version: ${{ env.RELEASE_BUMP }}
