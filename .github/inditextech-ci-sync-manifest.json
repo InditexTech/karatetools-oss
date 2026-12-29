@@ -44,7 +44,7 @@
   "creation_year": 2026,
   "integrity": {
     "algorithm": "hmac-sha256",
-    "signature": "0d3194861dfd39c74d067a39428ff825ef3d3175c405fe5002009b3876561be5"
+    "signature": "90acc5a8e1c47554b3682336e255f68d2d6a017134cc04df1ceca27806e47481"
   },
   "managed_by": "InditexTech CI governance",
   "managed_paths": {
@@ -53,10 +53,14 @@
     ".github/ISSUE_TEMPLATE/3-other.yml": "5a839b39a98704036210dee498146f51bd5a6c057228685680e02004ff063a9a",
     ".github/ISSUE_TEMPLATE/config.yml": "10e5dee4d49aa9e7792ceb4c986160c61f95da1ba00a64bf06e5f1f636cd17ec",
     ".github/PULL_REQUEST_TEMPLATE.md": "23a0b0ac79a9020ccac9c013582a01f86e2df2ae7f914673583b9a3368313041",
-    ".github/dependabot.yml": "5302319ae0507b4b3b9777ac26160a2a53581495035bca4c5d7a6f149e21f24d",
+    ".github/dependabot.yml": "8793a9ec351e1d76d5f2af5c4942233492760dcdec45f4ca156a0ea7a4718de5",
     ".github/inditextech-ci-java.json": "7a1aaaab9a8a5b39448e5bf679c0fbaf3fa5e80547f608ded10ff3b0f8a3565f",
     ".github/workflows/code-release_preview.yml": "efc26d15cde4f7e675b9cc9922851ed904942ec65ef742b7ba06fb2423f9d39d",
     ".github/workflows/codeql.yml": "b4ef9dfddd7b28387b669d48a4228225dc1d6dc76f98d21b65dd4a324d228ad5",
+    ".github/workflows/malware-pr-review.lock.yml": "ee27348b55b852e72c2dca57b237a476fc2c6daebd5e44f58849985a57aecfd0",
+    ".github/workflows/malware-pr-review.lock.yml.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
+    ".github/workflows/malware-pr-review.md": "e82e3fc8c91ba985c3ad14bb01ed2ef488bdb4d7eb840984484c43ff52e5b3c1",
+    ".github/workflows/malware-pr-review.md.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
     ".github/workflows/pr-verify.yml": "5628d1d93c09cb761602fcfc3857c325e2dc542cadc159a1edad58d1818d0de0",
     ".github/workflows/push-verify.yml": "643f6905fa30284af4a2eabac752293b2e785a5e82449bb6d97950624386829c",
     ".github/workflows/scorecard-analysis.yml": "b45c2a0f87801796cefb4363d9f1414891b0734bc07de3f50d4a880e22faea10",
@@ -79,7 +83,7 @@
   },
   "schema_version": 2,
   "source_digests": {
-    "base": "b5d5302dc47b88e363dd1b3adb1c043f85923a8480b8ce057928657fe049872c",
+    "base": "5096c521da2a480f798ef2c8f9a398b7b413aae98c598893ab4d06474ea50e9e",
     "java": "6934a15820db2aa0105e86a441fe7613ea50f037574eb286ccd4659dc7461b27"
   }
 }
